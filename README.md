@@ -2,7 +2,7 @@
 #### Contact: teerapong.lad@gmail.com
 
 ```
-I am a FullStack developer living in Bangkok, Thailand.
+(ㆆᴗㆆ) E2E Software Productionization 🌞 INTP (Structuralist) 👾 living in Bangkok, Thailand.
 
 ```
 
